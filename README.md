@@ -7,7 +7,6 @@ A modern, blazing-fast port scanner with **Rust + AVX-512 SIMD** core that **out
 [![Performance](https://img.shields.io/badge/Performance-AVX--512%20Accelerated-brightgreen)](BUILD.md)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org/)
 [![Rust](https://img.shields.io/badge/Rust-1.70%2B-orange)](https://www.rust-lang.org/)
-[![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 
 ---
 
@@ -464,11 +463,9 @@ Contributions are welcome! Areas of interest:
 
 ---
 
-## 📝 License
+## License
 
-MIT License - See LICENSE file for details
-
----
+This project is licensed under the **SWORD Restricted Source Licence v1.0 (SRSL-1.0)**. Personal and non-commercial use is permitted under its terms; commercial exploitation requires a separate written agreement. See [LICENSE](LICENSE).
 
 ## 🙏 Acknowledgments
 
