@@ -35,7 +35,6 @@ setup(
         'Topic :: Security',
         'Topic :: System :: Networking',
         'Topic :: System :: Networking :: Monitoring',
-        'License :: OSI Approved :: MIT License',
         'Programming Language :: Python :: 3',
         'Programming Language :: Python :: 3.8',
         'Programming Language :: Python :: 3.9',

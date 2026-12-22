@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "High-performance async port scanner with AVX-512 acceleration and CVE integration"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "MIT" }
+license = { text = "SWORD Restricted Source Licence v1.2 (SRSL-1.2)" }
 authors = [
     { name = "HDAIS Project" }
 ]
@@ -21,7 +21,6 @@ classifiers = [
     "Topic :: Security",
     "Topic :: System :: Networking",
     "Topic :: System :: Networking :: Monitoring",
-    "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.8",
     "Programming Language :: Python :: 3.9",
